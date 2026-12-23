@@ -62,9 +62,9 @@ Leave out `--at` and it reports on the last finished shift.
 | Notes that the rules left for a person | 43 of 100 |
 | Notes that the rules got wrong | 4 of 100 |
 
-**Sensor checks.** The limits were chosen on 12 made-up plants and then scored once on 30 others. The same program made both sets, so a real machine will be harder. One alarm in four was false. All of those were on motor current, which also moves when a machine changes to another product.
+**Sensor checks.** The limits were chosen on 12 made-up plants and then scored on 30 others. The same program made both sets, so a real machine will be harder. One alarm in four was false. All of those were on motor current, which also moves when a machine changes to another product.
 
-**Cause rules.** The 100 notes in [`blind_notes.csv`](src/downtime/blind_notes.csv) were made up by an AI model that was not shown the rules, with the typos and shorthand of a real log. The rules have not been tuned on them since. On the 60 notes that the rules were written with, the score is 59, and that gap is why the blind score is the one in the table. The rules are careful more than clever: they rarely guess wrong, but they give up on almost half the notes. Two things raise that: your plant's own words in `plant.toml`, or the AI option below, which has not been scored yet.
+**Cause rules.** The 100 notes in [`blind_notes.csv`](src/downtime/blind_notes.csv) were made up by an AI model that was not shown the rules, with the typos and shorthand of a real log. The rules have not been tuned on them since. On the 60 notes that the rules were written with, the score is 59, and that gap is why the blind score is the one in the table. The rules are careful more than clever: they rarely guess wrong, but they give up on almost half the notes. Adding your plant's own words to `plant.toml` should help. So may the AI option below, which has not been scored yet.
 
 ## Use your own data
 
