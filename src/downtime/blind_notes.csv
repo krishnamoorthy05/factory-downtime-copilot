@@ -1,0 +1,101 @@
+cause,note
+mechanical,gearbox screaming then siezed up
+mechanical,oil pouring out from under the press
+mechanical,belt snapped by the oven
+mechanical,clamp cyl wont hold seal blown
+mechanical,chain came off sprocket agian
+mechanical,infeed roller bearing gone
+mechanical,pump not building presure
+mechanical,ram creeping down hose burst
+mechanical,coupling sheared
+mechanical,gripper not closing air leaking somewhere
+mechanical,loud knocking from main drive had to kill it
+mechanical,spindle belt slipping stinks of rubber
+mechanical,valve stuck ram wont come back up
+mechanical,agitator shaft bent
+mechanical,pusher arm broke off
+mechanical,extraction fan wobling shook its bolts out
+mechanical,overhead trolley jammed solid
+mechanical,take up roll is not turn bearing finish
+electrical,photo eye dead on outfeed
+electrical,breaker keeps triping
+electrical,hmi went black
+electrical,servo fault axis 2 wont reset
+electrical,lost power whole bay 20 min
+electrical,prox not seeing the part
+electrical,vfd overcurrent alm x5
+electrical,burnt smell from cabinet contactor welded shut
+electrical,encoder cable got cut by forklift
+electrical,plc lost comms with robot
+electrical,zone 3 not heating blown fuse
+electrical,estop wont clear found loose wire
+electrical,motor winding burn out smoke coming
+electrical,light curtian tripping with nobody there
+electrical,thermocouple reading 999
+electrical,storm flicker knocked all the drives off
+tooling,punch chipped
+tooling,drill snapped in hole 4
+tooling,inserts shot after 40 pcs
+tooling,knife blunt tearing the film
+tooling,ejector pin broke cavity 2
+tooling,end mill let go scrapped 1 pc
+tooling,doctor blade nicked streaks all over
+tooling,needels broken on 3 heads
+tooling,die cracked sent to toolroom
+tooling,burrs everywhere needs a regrind
+tooling,tap broke off inside part
+material,no coil
+material,resin too wet splay on everything
+material,ran out of cartons
+material,sugar truck didnt turn up
+material,film roll keeps snapping bad batch from suplier
+material,reel was damp web breaking every 5 min
+material,labels not in stores none till tmrw
+material,yarn very weak it break all shift
+material,steel came in too thick wont feed
+material,glue drum empty no spare
+material,bottles from vendor oval keep falling over
+material,wrong grade pellets deliverd
+quality,qa put lot on hold
+quality,holes 0.3 over
+quality,leakers at seal test qc told us stop
+quality,shade is off lab say no
+quality,packs light by 6g had to stop and check
+quality,bore drifting out of tol
+quality,last 50 pcs dims wrong sorting them
+quality,ph too high batch held by lab
+quality,scratchs on panels inspector rejecting all
+quality,line stood while we recheck parts customer complained
+quality,biscuit moisture to high cant release
+waiting,no forklift
+waiting,operator off sick nobody to run it
+waiting,palletizer down behind us all backed up
+waiting,waitng for crane
+waiting,nobody to releive me for lunch
+waiting,oven upstream not sending anything
+waiting,finish bins full no one take away
+waiting,one guy for 3 machines mine sat idle
+waiting,whole crew in safety meeting
+waiting,packing cant keep up we are blocked
+waiting,lorry not here dock is full nowhere to put pallets
+changeover,swaping to 500ml
+changeover,red to white purge took ages
+changeover,new job set up 2 hrs
+changeover,die change for pn 4471
+changeover,switching sku had to move guide rails
+changeover,putting in jaws and offsets for next order
+changeover,size chnge 12mm to 16mm
+changeover,rinse out between nut and nut free recipe
+planned_maintenance,weekly grease
+planned_maintenance,pm day
+planned_maintenance,sunday deep clean as per rota
+planned_maintenance,scale calibraton due today
+planned_maintenance,yearly boiler inspection line off
+planned_maintenance,monthly filter swap by maint
+planned_maintenance,1000 hr oil change was booked in
+unknown,stopped
+unknown,down 40 min
+unknown,same as yesterday
+unknown,machine no good
+unknown,idk was like this when i came in
+unknown,see mike

@@ -1,0 +1,61 @@
+cause,note
+mechanical,gearbox making a grinding noise so we shut it down
+mechanical,conveyor belt torn near the return roller
+mechanical,hydraulic oil all over the floor from the press
+mechanical,bearing on discharge side seized up
+mechanical,chain came off the sprocket again
+mechanical,air leak at the pusher cylinder no pressure
+mechanical,pump shaft coupling sheared
+mechanical,guide rail bent after a jam
+mechanical,vibrating badly fitter says bearing is gone
+mechanical,cooling water leaking from hose
+electrical,main drive tripped on overload
+electrical,photo eye not picking up bottles
+electrical,HMI frozen had to reboot the panel
+electrical,plc lost comms with the robot
+electrical,blown fuse in the control cabinet
+electrical,encoder fault on axis 2
+electrical,emergency stop circuit will not reset
+electrical,motor starter burnt out
+electrical,temperature probe reading nonsense replaced it
+electrical,whole line lost power for a few minutes
+tooling,punch chipped swapped for the spare
+tooling,insert worn out changed cutting edge
+tooling,drill bit snapped in the part
+tooling,mould needs polishing parts sticking
+tooling,die cracked on station 3
+tooling,sealing jaw teflon worn through
+material,ran out of caps waiting on warehouse
+material,no film left on the reel and none in store
+material,bad batch of preforms splitting in the blow station
+material,labels delivered are the wrong size
+material,coil steel too thick will not feed
+material,resin still wet had to dry it again
+quality,QA put the line on hold for weight checks
+quality,fill levels out of spec adjusting
+quality,scrap rate too high stopped to investigate
+quality,first off failed inspection
+quality,caps not torqued right rework of two pallets
+quality,burrs on every part resetting offsets
+changeover,switching over from 500 ml to 1 litre
+changeover,setting up for the next order
+changeover,new job loading program and fixtures
+changeover,format change to six pack
+changeover,colour change purge black to clear
+planned_maintenance,weekly greasing and inspection
+planned_maintenance,scheduled PM by maintenance team
+planned_maintenance,planned filter replacement
+planned_maintenance,annual service of the compressor
+planned_maintenance,end of week clean down
+waiting,nobody available to run the machine
+waiting,operator on break no cover
+waiting,forklift tied up with a truck
+waiting,waiting for the next process to clear
+waiting,downstream palletiser full nowhere to put product
+waiting,starved by upstream mixer
+waiting,team meeting
+waiting,fire drill
+unknown,stopped
+unknown,see previous shift
+unknown,???
+unknown,reset and ran ok

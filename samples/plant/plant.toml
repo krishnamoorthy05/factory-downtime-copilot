@@ -1,0 +1,22 @@
+# The sample plant. Times are plant local time.
+name = "Sample plant"
+machines = ["Press 1", "Press 2", "Filler", "Packer"]
+
+[[shifts]]
+name = "Morning"
+start = "06:00"
+end = "14:00"
+
+[[shifts]]
+name = "Afternoon"
+start = "14:00"
+end = "22:00"
+
+[[shifts]]
+name = "Night"
+start = "22:00"
+end = "06:00"
+
+# Words that only your plant uses, added to the built-in list.
+[vocabulary]
+material = ["empty silo"]
